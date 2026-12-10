@@ -1,9 +1,10 @@
 // ==UserScript==
 // @name           Hatena Bookmark Side-by-Side Comments
 // @namespace      https://github.com/banyan/
-// @version        1.3.0
+// @version        1.3.1
 // @description    はてなブックマークの注目コメントと新着コメントを並べて表示する
 // @match          https://b.hatena.ne.jp/entry/*
+// @match          https://b.hatena.ne.jp/entry?*
 // @run-at         document-end
 // @grant          none
 // ==/UserScript==
